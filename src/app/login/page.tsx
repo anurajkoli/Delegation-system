@@ -57,23 +57,23 @@ export default function LoginPage() {
         <div className="grid gap-4">
           {mode === 'signup' && (
             <>
-              <input className="border border-gray-200 rounded-lg px-3 py-2 text-sm w-full focus:outline-none focus:ring-2 focus:ring-blue-500"
+              <input className="border border-gray-200 rounded-lg px-3 py-2 text-sm text-gray-900 w-full focus:outline-none focus:ring-2 focus:ring-blue-500"
                 placeholder="Your full name" value={name} onChange={e => setName(e.target.value)} />
               <div className="grid grid-cols-2 gap-2">
                 <button onClick={() => setRole('employee')}
-                  className={`py-2 px-4 rounded-lg border text-sm font-medium transition-colors ${role === 'employee' ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-gray-600 border-gray-200'}`}>
+                  className={`py-2 px-4 rounded-lg border text-sm text-gray-900 font-medium transition-colors ${role === 'employee' ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-gray-600 border-gray-200'}`}>
                   Employee
                 </button>
                 <button onClick={() => setRole('manager')}
-                  className={`py-2 px-4 rounded-lg border text-sm font-medium transition-colors ${role === 'manager' ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-gray-600 border-gray-200'}`}>
+                  className={`py-2 px-4 rounded-lg border text-sm text-gray-900 font-medium transition-colors ${role === 'manager' ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-gray-600 border-gray-200'}`}>
                   Manager
                 </button>
               </div>
             </>
           )}
-          <input className="border border-gray-200 rounded-lg px-3 py-2 text-sm w-full focus:outline-none focus:ring-2 focus:ring-blue-500"
+          <input className="border border-gray-200 rounded-lg px-3 py-2 text-sm text-gray-900 w-full focus:outline-none focus:ring-2 focus:ring-blue-500"
             placeholder="Email address" type="email" value={email} onChange={e => setEmail(e.target.value)} />
-          <input className="border border-gray-200 rounded-lg px-3 py-2 text-sm w-full focus:outline-none focus:ring-2 focus:ring-blue-500"
+          <input className="border border-gray-200 rounded-lg px-3 py-2 text-sm text-gray-900 w-full focus:outline-none focus:ring-2 focus:ring-blue-500"
             placeholder="Password" type="password" value={password} onChange={e => setPassword(e.target.value)} />
           {error && <p className="text-red-500 text-sm">{error}</p>}
           <button onClick={handleSubmit} disabled={loading}
